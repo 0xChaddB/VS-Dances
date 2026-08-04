@@ -1,0 +1,14 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "dancesmod",
+  "name": "Dances",
+  "authors": [
+    "chaddb"
+  ],
+  "description": "Adds dance emotes to the game, with support for drop-in custom dances via asset packs.",
+  "version": "0.1.0",
+  "dependencies": {
+    "game": "*"
+  }
+}

@@ -1,0 +1,6 @@
+DancesMod/bin/
+DancesMod/obj/
+reference/
+tools/
+.DS_Store
+*.bbmodel

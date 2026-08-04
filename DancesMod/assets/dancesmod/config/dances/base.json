@@ -1,0 +1,7 @@
+[
+  { "code": "cheer", "displayName": "Cheer", "animation": "cheer" },
+  { "code": "wave", "displayName": "Wave", "animation": "wave" },
+  { "code": "shrug", "displayName": "Shrug", "animation": "shrug" },
+  { "code": "laugh", "displayName": "Laugh", "animation": "laugh" },
+  { "code": "nod", "displayName": "Nod", "animation": "nod" }
+]

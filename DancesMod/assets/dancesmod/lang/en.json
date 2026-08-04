@@ -1,0 +1,11 @@
+{
+  "dancesmod:hotkey-quickdance": "Quick Dance",
+  "dancesmod:cmd-description": "Play or manage dance emotes",
+  "dancesmod:cmd-mounted": "You can't dance while mounted",
+  "dancesmod:cmd-only-players": "Only players can dance",
+  "dancesmod:cmd-not-found": "No dance found with code '{0}'",
+  "dancesmod:cmd-dance-started": "Now dancing: {0}",
+  "dancesmod:cmd-dance-stopped": "Stopped dancing: {0}",
+  "dancesmod:cmd-available-dances": "Available dances: {0}",
+  "dancesmod:cmd-all-stopped": "Stopped all dances"
+}
